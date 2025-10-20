@@ -1,7 +1,7 @@
 ###############################################################################
 #
 # Georg Bauer
-# 25.04.2019
+# 20.10.2025
 #
 # Analyze log files of spice created with .meas-function.
 # Only for files with step information.
