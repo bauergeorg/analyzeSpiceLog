@@ -5,13 +5,22 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "analyze test.log",
+            "name": "trans1.log",
             "type": "python",
             "request": "launch",
             "program": "${workspaceFolder}/analyzeSpiceLog.py",
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
-            "args": ["test.log"]
+            "args": ["trans1.log"]
+        },
+        {
+            "name": "ac1.log",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/analyzeSpiceLog.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": ["ac1.log"]
         }
     ]
 }

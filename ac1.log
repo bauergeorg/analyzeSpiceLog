@@ -1,0 +1,37 @@
+LTspice 24.1.10 for Windows
+Circuit: C:\git\analyzeSpiceLog\ac1.net
+Start Time: Mon Oct 20 23:07:53 2025
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+.step res=10
+.step res=20
+.step res=30
+.step res=40
+.step res=50
+.step res=60
+.step res=70
+.step res=80
+.step res=90
+.step res=100
+Total elapsed time: 0.181 seconds.
+
+Files loaded:
+C:\git\analyzeSpiceLog\ac1.net
+
+
+Measurement: out
+  step	v(out)	at
+     1	(-1.44507011621dB,-32.1419076353°)	1000000
+     2	(-4.11474362027dB,-51.488112746°)	1000000
+     3	(-6.58303143044dB,-62.0533127545°)	1000000
+     4	(-8.6430615588dB,-68.3030160285°)	1000000
+     5	(-10.3621373824dB,-72.3432128486°)	1000000
+     6	(-11.821928927dB,-75.1439487191°)	1000000
+     7	(-13.084454118dB,-77.190750208°)	1000000
+     8	(-14.1939703627dB,-78.7482742751°)	1000000
+     9	(-15.1821796948dB,-79.9715602402°)	1000000
+    10	(-16.0722352658dB,-80.956938921°)	1000000

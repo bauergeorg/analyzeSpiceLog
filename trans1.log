@@ -1,0 +1,37 @@
+LTspice 24.1.10 for Windows
+Circuit: C:\git\analyzeSpiceLog\trans1.net
+Start Time: Mon Oct 20 23:02:12 2025
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Per .tran options, skipping operating point for transient analysis.
+.step res=10
+.step res=20
+.step res=30
+.step res=40
+.step res=50
+.step res=60
+.step res=70
+.step res=80
+.step res=90
+.step res=100
+Total elapsed time: 0.291 seconds.
+
+Files loaded:
+C:\git\analyzeSpiceLog\trans1.net
+
+
+Measurement: out
+  step	v(out)	at
+     1	4.9664252157	5e-07
+     2	4.58873488614	5e-07
+     3	4.0537669688	5e-07
+     4	3.56567612203	5e-07
+     5	3.15639217618	5e-07
+     6	2.82528770852	5e-07
+     7	2.5487719358	5e-07
+     8	2.32348590733	5e-07
+     9	2.12614920814	5e-07
+    10	1.96362709522	5e-07
