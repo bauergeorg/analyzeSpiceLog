@@ -15,9 +15,8 @@
 
 import sys
 import os
-import math
-import matplotlib.pyplot as plt
 import re
+import matplotlib.pyplot as plt
 
 def parse_db_phase(s):
   """Parse a token like '(42.1588411148dB,-38.6975900851Â°)' or
@@ -79,6 +78,7 @@ acutalLineNumber = 1
 lines = [actualLine]
 lineNumber = [acutalLineNumber]
 
+# parse file line by line
 print(">>> start of file:")
 while actualLine:
   print("line {}: {}".format(acutalLineNumber, actualLine.strip()))
